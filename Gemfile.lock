@@ -50,11 +50,9 @@ GEM
       fiber-storage
     fiber-storage (1.0.1)
     forwardable-extended (2.6.0)
-    google-protobuf (4.36.2-x64-mingw-ucrt)
-      bigdecimal
+    google-protobuf (4.37.0-x64-mingw-ucrt)
       rake (~> 13.3)
-    google-protobuf (4.36.2-x86_64-linux-gnu)
-      bigdecimal
+    google-protobuf (4.37.0-x86_64-linux-gnu)
       rake (~> 13.3)
     hashery (2.1.2)
     html-proofer (5.2.3)
@@ -144,10 +142,10 @@ GEM
     rexml (3.4.4)
     rouge (4.7.0)
     safe_yaml (1.0.5)
-    sass-embedded (1.81.1-x64-mingw-ucrt)
-      google-protobuf (~> 4.28)
-    sass-embedded (1.81.1-x86_64-linux-gnu)
-      google-protobuf (~> 4.28)
+    sass-embedded (1.109.0-x64-mingw-ucrt)
+      google-protobuf (~> 4.31)
+    sass-embedded (1.109.0-x86_64-linux-gnu)
+      google-protobuf (~> 4.31)
     sawyer (0.9.3)
       addressable (>= 2.3.5)
       faraday (>= 0.17.3, < 3)
@@ -179,7 +177,7 @@ DEPENDENCIES
   jekyll-include-cache
   jekyll-sitemap
   just-the-docs!
-  sass-embedded (< 1.82.0)
+  sass-embedded (< 1.110.0)
   wdm (>= 0.1.0)
   zeitwerk (~> 2.7.1)
 
